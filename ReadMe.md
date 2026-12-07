@@ -1,23 +1,65 @@
-# 💫 About Me
-🔭 I’m currently working on developing a new mobile application using **Flutter**, aimed at simplifying task management for busy professionals.
-👯 I’m looking to collaborate on open-source projects related to mobile development, particularly those involving cross-platform frameworks.
+<div align="center">
 
-## 🌐 Socials
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/wahyudiramadhan__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wahyudi-ramadhan) 
+# Hi, I'm Wahyudi Ramadhan 👋
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=02569B&center=true&vCenter=true&width=500&lines=Mobile+Developer+%7C+Flutter+Enthusiast;Building+apps+for+busy+professionals;Open+to+open-source+collaboration" alt="Typing SVG" />
+</a>
+
+<a href="https://linkedin.com/in/wahyudi-ramadhan"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/wahyudiramadhan__"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+
+</div>
+
+---
+
+## 💫 About Me
+
+- 🔭 Currently building a **Flutter** mobile app that makes task management simpler for busy professionals
+- 👯 Looking to collaborate on **open-source mobile projects**, especially cross-platform frameworks
+- 🧩 Comfortable across the stack: mobile, backend APIs, databases, and IoT hardware
+- 💬 Ask me about Flutter, Laravel, Express.js, or Raspberry Pi / Arduino projects
 
 ---
 
 ## 💻 Tech Stack
 
-### 📱 Mobile
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Android Studio](https://img.shields.io/badge/Android%20Studio-3DDC84.svg?style=for-the-badge&logo=android-studio&logoColor=white)
+<table>
+  <tr>
+    <td align="center"><b>📱 Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=flutter,dart,androidstudio" alt="Mobile"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>⚙️ Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=laravel,php,express,nodejs" alt="Backend"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🗄️ Database</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,firebase" alt="Database"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>🛠️ IoT & Infra</b></td>
+    <td><img src="https://skillicons.dev/icons?i=raspberrypi,arduino" alt="IoT"/></td>
+  </tr>
+</table>
 
-### ⚙️ Backend
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+---
 
-### 🗄️ Database
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+## 📊 GitHub Stats
 
-### 🛠️ IoT & Infra
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) 
+<div align="center">
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ *Thanks for stopping by! Feel free to reach out if you want to build something together.* ⭐
+
+</div>
